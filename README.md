@@ -1,3 +1,15 @@
+**This project is retired.** The original documentation is kept below for reference. Active development of the home library and reader continues in Foliowake.
+
+[![Foliowake, your home ebook library](docs/foliowake-banner.webp)](https://mak-alex.github.io/foliowake/)
+
+Use Foliowake to organize and read supported ebook files you already downloaded. Download new purchases through LitRes, then import the files into Foliowake.
+
+[Foliowake on GitHub](https://github.com/mak-alex/foliowake) · [Downloads](https://github.com/mak-alex/foliowake/releases/latest)
+
+Развитие litres-backup завершено. Уже скачанные книги можно добавить в Foliowake.
+
+---
+
 ## litres-backup - Assistant for backing up your books from a book resource litres.ru
 
 ### Opportunities:
